@@ -1,0 +1,92 @@
+# =========================
+
+# 📦 Dependencies
+
+# =========================
+
+node_modules/
+FrontEnd/project/node_modules/
+BackEnd/node_modules/
+
+# =========================
+
+# 🔐 Environment variables
+
+# =========================
+
+.env
+.env.*
+BackEnd/.env
+
+# =========================
+
+# 🏗️ Build files
+
+# =========================
+
+build/
+dist/
+FrontEnd/project/build/
+
+# =========================
+
+# 📜 Logs
+
+# =========================
+
+logs/
+*.log
+npm-debug.log*
+
+# =========================
+
+# 💻 OS files
+
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# 🧠 IDE files
+
+# =========================
+
+.vscode/
+.idea/
+
+# =========================
+
+# 🗃️ Cache
+
+# =========================
+
+.cache/
+coverage/
+
+# =========================
+
+# ⚛️ React specific
+
+# =========================
+
+FrontEnd/project/.eslintcache
+
+# =========================
+
+# 🔧 Node backend
+
+# =========================
+
+pids/
+*.pid
+
+# =========================
+
+# ☕ Java (if used later)
+
+# =========================
+
+target/
+*.class
